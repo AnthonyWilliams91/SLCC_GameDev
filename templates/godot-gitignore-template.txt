@@ -1,0 +1,208 @@
+# Godot .gitignore Template
+# ========================
+# SLCC Game Development Workshop - Chapter 3
+#
+# HOW TO USE:
+# 1. Copy this entire file
+# 2. Create a file named ".gitignore" (with the dot!) in your project root
+# 3. Paste this content into that file
+# 4. Save and commit to Git
+#
+# PURPOSE:
+# This file tells Git which files to IGNORE (not track).
+# Godot auto-generates files you don't want in version control
+# (build files, cache, etc.). This keeps your repo clean.
+
+
+# ============================================================
+# GODOT ENGINE FILES (Auto-Generated, Don't Commit)
+# ============================================================
+
+# Import cache folder
+# ---------------------
+# Godot stores imported asset data here. Regenerates automatically.
+# DO NOT COMMIT (can be several GB for large projects).
+.import/
+
+# Export configuration files
+# ----------------------------
+# These store platform-specific export settings (Android keys, etc.).
+# DON'T commit unless you're sure you want to share credentials.
+export.cfg
+export_presets.cfg
+
+# Mono/C# specific (if using C# in Godot)
+# -----------------------------------------
+# These are build files for C# projects.
+.mono/
+data_*/
+
+# Translation cache
+# ------------------
+# Godot's localization system generates these.
+*.translation
+
+
+# ============================================================
+# OPERATING SYSTEM FILES (Junk Files)
+# ============================================================
+
+# macOS system files
+# -------------------
+# macOS creates these hidden files everywhere. Useless in Git.
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS thumbnails
+Icon
+
+# macOS resource forks (optional)
+._*
+
+# Windows system files
+# ---------------------
+# Windows creates thumbnail cache files.
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Windows folder config
+$RECYCLE.BIN/
+
+# Linux system files
+# -------------------
+# Linux text editor backup files
+*~
+.directory
+
+
+# ============================================================
+# TEXT EDITOR / IDE FILES
+# ============================================================
+
+# Visual Studio Code
+# -------------------
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs (Rider, IntelliJ)
+# ---------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+# -------------
+*.sublime-project
+*.sublime-workspace
+
+# Vim/Neovim
+# -----------
+*.swp
+*.swo
+*.swn
+*~
+
+# Emacs
+# ------
+*~
+\#*\#
+.\#*
+
+
+# ============================================================
+# BUILD / EXPORT FILES (Generated When You Export Game)
+# ============================================================
+
+# Godot export builds
+# --------------------
+# When you export your game, Godot creates platform-specific builds.
+# DON'T commit these to Git (they're huge).
+# Upload to itch.io or Steam instead.
+
+# Build folders
+builds/
+export/
+dist/
+
+# Platform-specific builds
+*.exe
+*.x86_64
+*.x86
+*.apk
+*.ipa
+*.zip
+*.dmg
+*.app
+
+# HTML5 exports (optional - uncomment if you don't want to commit)
+# *.html
+# *.js
+# *.wasm
+# *.pck
+
+
+# ============================================================
+# DEBUGGING / LOGS
+# ============================================================
+
+# Godot log files (optional - usually small, but can ignore)
+# logs/
+# *.log
+
+
+# ============================================================
+# CUSTOM PROJECT-SPECIFIC IGNORES
+# ============================================================
+
+# Add your own rules here!
+# Example: Ignore a "Work in Progress" folder
+# WIP/
+
+# Example: Ignore large video files
+# *.mp4
+# *.mov
+
+
+# ============================================================
+# NOTES FOR BEGINNERS
+# ============================================================
+#
+# WHAT TO COMMIT (Include in Git):
+#   ✅ .tscn files (scenes)
+#   ✅ .gd files (scripts)
+#   ✅ .tres files (resources)
+#   ✅ Sprites, audio, fonts (assets)
+#   ✅ project.godot (project settings)
+#   ✅ This .gitignore file!
+#
+# WHAT NOT TO COMMIT (Ignored by this file):
+#   ❌ .import/ folder (cache)
+#   ❌ Exported builds (.exe, .apk)
+#   ❌ OS junk (.DS_Store, Thumbs.db)
+#   ❌ Editor config (.vscode/, .idea/)
+#
+# WHY?
+#   - Keeps repo size small
+#   - Avoids merge conflicts on auto-generated files
+#   - Prevents committing sensitive data (export keys)
+#
+# TROUBLESHOOTING:
+#   - File still tracked even though it's in .gitignore?
+#     → Run: git rm --cached filename
+#     → Then commit again
+#
+#   - Want to see what Git is ignoring?
+#     → Run: git status --ignored
+#
+# MORE INFO:
+#   - Godot Git guide: docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html
+#   - Git documentation: git-scm.com/docs/gitignore
+#
+# ============================================================
+
+
+# END OF GODOT .gitignore TEMPLATE
+# Copy everything above this line into your .gitignore file!
